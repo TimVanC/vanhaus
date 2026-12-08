@@ -2,7 +2,7 @@ import { BookCallLink } from "@/components/common/buttons";
 import { CheckIcon } from "@/components/common/icons";
 import { Reveal } from "@/components/common/reveal";
 
-const points = ["30 minutes on a call", "No cost, no obligation", "A fixed price before we build", "You talk to the people building it"];
+const points = ["30 minutes on a call", "No cost, no obligation", "A fixed price before we start", "You talk to the people building it"];
 
 /** A slim band right under the hero that makes the free discovery call impossible to miss. */
 export function Discovery() {

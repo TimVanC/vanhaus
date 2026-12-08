@@ -25,12 +25,12 @@ export const stats = [
   { value: `${PROJECT_COUNT}+`, label: "projects shipped" },
   { value: `Since ${FIRST_YEAR}`, label: "building for businesses" },
   { value: "1,000+", label: "calls answered by our AI" },
-  { value: "80 to 90%", label: "less reporting time for multiple clients" },
+  { value: "80 to 90%", label: "less time on reporting" },
 ];
 
 export const trustPoints = [
   {
-    title: "You talk to the person building it",
+    title: "You talk to the people building it",
     body: "No account managers in the middle. Questions go straight to the engineer.",
   },
   {
